@@ -1,5 +1,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/BlaMacfly/RappelzCore/images/RappelzCore-400.png" alt="RappelzCore" width="160"></p>
 
+<p align="center"><a href="https://discord.gg/RPtfV6GjZz"><img src="https://img.shields.io/badge/Discord-Rejoindre-5865F2?logo=discord&logoColor=white" alt="Discord RappelzCore"></a></p>
+
 **[[Accueil|Home]]**
 
 **Mise en route**
