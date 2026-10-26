@@ -12,7 +12,7 @@
 jeu Rappelz, lui aussi en Rust. Les deux ont été reconstruits par rétro-ingénierie (REA / Ghidra) du
 client **Rappelz NoLimits** (`SFrame.exe`, version 1.3.60).
 
-| | RappelzCore (branche [`RappelzCore`](https://github.com/BlaMacfly/RappelzCore/tree/RappelzCore)) | RappelzRust (branche [`RappelzRust`](https://github.com/BlaMacfly/RappelzCore/tree/RappelzRust)) |
+| | <img src="https://raw.githubusercontent.com/wiki/BlaMacfly/RappelzCore/images/RappelzCore-400.png" alt="RappelzCore" width="140"><br>RappelzCore (branche [`RappelzCore`](https://github.com/BlaMacfly/RappelzCore/tree/RappelzCore)) | <img src="https://raw.githubusercontent.com/wiki/BlaMacfly/RappelzCore/images/RappelzRust-400.png" alt="RappelzRust" width="140"><br>RappelzRust (branche [`RappelzRust`](https://github.com/BlaMacfly/RappelzCore/tree/RappelzRust)) |
 |---|---|---|
 | Rôle | serveur : `authserver`, `worldserver`, `rz-dbimport` | client : `RappelzRust.exe`, `rz-extractor` |
 | Données | bases **AzerothCore** : `acore_auth`, `acore_characters`, `acore_world` | archives **MPQ** et bases **DBC** comme un client World of Warcraft 3.3.5 |

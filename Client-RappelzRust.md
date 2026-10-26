@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/BlaMacfly/RappelzCore/images/RappelzRust-400.png" alt="RappelzRust" width="300">
+</p>
+
 # Client RappelzRust
 
 ## Installation
