@@ -1,0 +1,1 @@
+RappelzCore & RappelzRust — GPL-2.0 · schéma SQL issu d'[AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) · Rappelz est une marque de ses propriétaires respectifs ; aucun fichier du jeu n'est distribué.
