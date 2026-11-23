@@ -14,7 +14,7 @@ Bases de données : `"hôte;port;utilisateur;mot_de_passe;base"`.
 
 | Clé | Défaut | Rôle |
 |---|---|---|
-| `LoginDatabaseInfo` | `127.0.0.1;3306;acore;acore;acore_auth` | base des comptes |
+| `LoginDatabaseInfo` | `127.0.0.1;3306;rcore;rcore;rcore_auth` | base des comptes |
 | `LoginDatabase.WorkerThreads` | `4` | connexions MySQL |
 | `RealmServerPort` | `4615` | port des clients (`auth_port` du launcher NoLimits) |
 | `BindIP` | `0.0.0.0` | adresse d'écoute |
@@ -31,7 +31,7 @@ Bases de données : `"hôte;port;utilisateur;mot_de_passe;base"`.
 
 | Clé | Défaut | Rôle |
 |---|---|---|
-| `LoginDatabaseInfo` / `WorldDatabaseInfo` / `CharacterDatabaseInfo` | `…acore_auth` / `…acore_world` / `…acore_characters` | bases |
+| `LoginDatabaseInfo` / `WorldDatabaseInfo` / `CharacterDatabaseInfo` | `…rcore_auth` / `…rcore_world` / `…rcore_characters` | bases |
 | `RealmID` | `1` | id dans `realmlist` (son `port` doit valoir `WorldServerPort`) |
 | `DataDir` | `.` | dossier contenant `dbc/` |
 | `WorldServerPort` | `4514` | port des joueurs |

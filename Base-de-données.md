@@ -1,27 +1,29 @@
 # Base de données
 
+> Les bases s'appellent `rcore_*` depuis le 23/11/2026 (avant : `acore_*`, noms par défaut d'AzerothCore). Les tables et leur structure n'ont pas changé : une installation existante peut garder ses bases `acore_*` en conservant ses lignes `…DatabaseInfo`.
+
 RappelzCore utilise **exactement le schéma SQL d'AzerothCore**, importé du dépôt officiel
 (`data/sql/base`, commit `3179ea3` du 25/10/2026) :
 
 | Base | Tables | Contenu fourni |
 |---|---:|---|
-| `acore_auth` | 22 | structure + données de base d'AzerothCore (`realmlist`, permissions…) |
-| `acore_characters` | 108 | structure + données de base |
-| `acore_world` | 309 | **structure seule** ; les données viennent du client Rappelz via `rz-dbimport` |
+| `rcore_auth` | 22 | structure + données de base d'AzerothCore (`realmlist`, permissions…) |
+| `rcore_characters` | 108 | structure + données de base |
+| `rcore_world` | 309 | **structure seule** ; les données viennent du client Rappelz via `rz-dbimport` |
 
 Les ajouts propres à RappelzCore sont dans `sql/custom/` et ne modifient aucune table.
 
 ## Mise en place
 
 ```bash
-# 1. Utilisateur acore/acore et bases (comme data/sql/create/create_mysql.sql d'AzerothCore)
+# 1. Utilisateur rcore/rcore et bases (comme data/sql/create/create_mysql.sql d'AzerothCore)
 mariadb -uroot -p < sql/create/create_mysql.sql
 
 # 2. Schéma AzerothCore + ajouts RappelzCore
-tools/sql/import_all.sh 127.0.0.1 3306 acore acore
+tools/sql/import_all.sh 127.0.0.1 3306 rcore rcore
 
 # 3. Données du monde depuis les DBC (voir Conversion du client)
-rz-dbimport --data-dir <DataDir> --apply "127.0.0.1;3306;acore;acore;acore_world"
+rz-dbimport --data-dir <DataDir> --apply "127.0.0.1;3306;rcore;rcore;rcore_world"
 ```
 
 `rz-dbimport` écrit aussi le SQL dans `sql/import/db_world/rappelz_world.sql` (option `--out`).

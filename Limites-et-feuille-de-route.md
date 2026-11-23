@@ -13,7 +13,7 @@
   - terrain texturé, décors des cartes, personnages, PNJ et monstres animés ;
   - inventaire avec icônes, dialogues, boutique, combat, chat, minicarte, musiques et sons.
 - **Outils** : conversion complète du client vérifiée octet par octet, import des données du monde
-  dans `acore_world`.
+  dans `rcore_world`.
 
 ## Limites connues
 

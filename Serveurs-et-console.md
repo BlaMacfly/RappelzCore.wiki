@@ -10,13 +10,13 @@ worldserver -c worldserver.conf    # port 4514
 Au démarrage, le worldserver :
 1. se connecte aux trois bases ;
 2. charge les DBC du `DataDir` (`Job`, `Monster`, `Item`, `NpcResource`, `String`…) ;
-3. charge depuis `acore_world` les PNJ placés, les monstres placés, les boutiques et les lieux ;
+3. charge depuis `rcore_world` les PNJ placés, les monstres placés, les boutiques et les lieux ;
 4. remet les personnages hors ligne, marque le royaume en ligne, puis écoute les joueurs.
 
 ```
 INFO RappelzCore 0.1.0 — worldserver
 INFO >> 42 métiers chargés (Job.dbc)
-INFO >> 1497 PNJ placés (acore_world.creature)
+INFO >> 1497 PNJ placés (rcore_world.creature)
 INFO >> 407 destinations de téléportation (game_tele)
 INFO >> 7940 monstres (Monster.dbc)
 INFO >> 34682 objets (Item.dbc + item_template)

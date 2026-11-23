@@ -5,7 +5,7 @@
 | Outil | Usage |
 |---|---|
 | [Rust](https://rustup.rs/) (édition 2021, toolchain stable récente) | compilation |
-| MySQL 8 ou MariaDB 10.6+ (testé avec MariaDB 13.0) | bases `acore_*` (serveur) |
+| MySQL 8 ou MariaDB 10.6+ (testé avec MariaDB 13.0) | bases `rcore_*` (serveur) |
 | Client **Rappelz NoLimits** (`data.000`–`data.008`, `Resource\`) | données du jeu |
 | Git | récupération des sources |
 

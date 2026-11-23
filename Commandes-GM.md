@@ -31,4 +31,4 @@ Exemple pour remplir une boutique et un terrain de chasse à Laksy :
 ```
 
 Le monstre 711 est la Tortue de Ullr (niveau 1), l'objet 101101 l'Épée Longue. Les ids se
-trouvent dans `acore_world.creature_template` et `acore_world.item_template`.
+trouvent dans `rcore_world.creature_template` et `rcore_world.item_template`.

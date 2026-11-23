@@ -18,7 +18,7 @@ shared/
 RappelzCore/                                                          [branche RappelzCore]
   authserver    comptes, royaumes, clé one-time
   worldserver   lobby, monde, visibilité, chat, inventaire, PNJ, combat, GM, console
-  tools/rz-dbimport   DBC → acore_world
+  tools/rz-dbimport   DBC → rcore_world
 RappelzRust/
   client        RappelzRust.exe (macroquad)                          [branche RappelzRust]
   tools/rz-extractor  client Rappelz → MPQ/DBC ; DBC serveur
